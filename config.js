@@ -4,5 +4,5 @@
 //  (berakhiran /exec), lihat README.md Langkah C.
 // ============================================================
 window.SIMPRESENSI_CONFIG = {
-  API_URL: 'GANTI_DENGAN_URL_WEB_APP_SIMPRESENSI'
+  API_URL: 'https://script.google.com/macros/s/AKfycbypqHzp9mUBa3RIRT87vid5eQjnl8zFUmN5so_eOnnyG6UjDPR0JpwgyQpXjcKbJvvN/exec'
 };
